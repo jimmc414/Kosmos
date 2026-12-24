@@ -263,7 +263,7 @@ OPENAI_MODEL=meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo
 | `CLAUDE_TEMPERATURE` | No | `0.7` | Sampling temperature (0.0-1.0) |
 | `CLAUDE_ENABLE_CACHE` | No | `true` | Enable prompt caching |
 | `OPENAI_API_KEY` | If using OpenAI | - | OpenAI API key |
-| `OPENAI_MODEL` | No | `gpt-4-turbo` | Model name |
+| `OPENAI_MODEL` | No | `gpt-5.6-sol` | Model name |
 | `OPENAI_MAX_TOKENS` | No | `4096` | Max tokens per request |
 | `OPENAI_TEMPERATURE` | No | `0.7` | Sampling temperature (0.0-2.0) |
 | `OPENAI_BASE_URL` | No | - | Custom base URL for compatible APIs |

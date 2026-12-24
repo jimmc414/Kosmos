@@ -101,8 +101,8 @@ class OpenAIConfig(BaseSettings):
         alias="OPENAI_API_KEY"
     )
     model: str = Field(
-        default="gpt-4-turbo",
-        description="Model name (e.g., gpt-4-turbo, llama3.1:70b)",
+        default="gpt-5.6-sol",
+        description="Model name (e.g., gpt-5.6-sol, llama3.1:70b)",
         alias="OPENAI_MODEL"
     )
     max_tokens: int = Field(
@@ -146,14 +146,14 @@ class LiteLLMConfig(BaseSettings):
 
     Supports 100+ LLM providers via LiteLLM including:
     - Ollama (local): ollama/llama3.1:8b
-    - OpenAI: gpt-4-turbo
+    - OpenAI: gpt-5.6-sol
     - Anthropic: claude-3-5-sonnet-20241022
     - DeepSeek: deepseek/deepseek-chat
     - Azure, Bedrock, and many more
     """
 
     model: str = Field(
-        default="gpt-3.5-turbo",
+        default="gpt-5.6-terra",
         description="Model name in LiteLLM format (e.g., ollama/llama3.1:8b, deepseek/deepseek-chat)",
         alias="LITELLM_MODEL"
     )
@@ -1005,7 +1005,7 @@ class KosmosConfig(BaseSettings):
                     current = getattr(self.litellm, field_name, None)
                     # Only override if the field still has its default value
                     default_vals = {
-                        "model": "gpt-3.5-turbo",
+                        "model": "gpt-5.6-terra",
                         "api_key": None,
                         "api_base": None,
                         "max_tokens": 4096,
