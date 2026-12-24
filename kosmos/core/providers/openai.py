@@ -49,7 +49,7 @@ class OpenAIProvider(LLMProvider):
         # OpenAI official
         config = {
             'api_key': 'sk-...',
-            'model': 'gpt-4-turbo',
+            'model': 'gpt-5.6-sol',
             'max_tokens': 4096,
             'temperature': 0.7,
         }
@@ -81,7 +81,7 @@ class OpenAIProvider(LLMProvider):
         Args:
             config: Configuration dict with keys:
                 - api_key: OpenAI API key (or dummy for local)
-                - model: Model name (e.g., gpt-4-turbo, llama3.1:70b)
+                - model: Model name (e.g., gpt-5.6-sol, llama3.1:70b)
                 - max_tokens: Max tokens (default: 4096)
                 - temperature: Sampling temperature (default: 0.7)
                 - base_url: Custom base URL for OpenAI-compatible APIs
@@ -109,7 +109,7 @@ class OpenAIProvider(LLMProvider):
                 "OPENAI_API_KEY not provided in config or environment."
             )
 
-        self.model = get_config_value('model') or 'gpt-4-turbo'
+        self.model = get_config_value('model') or 'gpt-5.6-sol'
         self.max_tokens = get_config_value('max_tokens') or 4096
         temperature = get_config_value('temperature')
         self.temperature = temperature if temperature is not None else 0.7

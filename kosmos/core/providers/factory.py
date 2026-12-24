@@ -161,7 +161,7 @@ def get_provider_from_config(kosmos_config) -> LLMProvider:
             # Try to get config from environment
             import os
             provider_config = {
-                'model': os.getenv('LITELLM_MODEL', 'gpt-3.5-turbo'),
+                'model': os.getenv('LITELLM_MODEL', 'gpt-5.6-terra'),
                 'api_key': os.getenv('LITELLM_API_KEY'),
                 'api_base': os.getenv('LITELLM_API_BASE'),
                 'max_tokens': int(os.getenv('LITELLM_MAX_TOKENS', '4096')),
